@@ -52,3 +52,15 @@ The detailed project report and supporting screenshots will be available in this
 
 ## Scope and Disclaimer
 This investigation was conducted in an isolated virtual lab using an intentionally vulnerable target machine. It was performed for educational purposes. Actual exploitation and unauthorised access were not established.
+## Project Documentation
+
+- [Detailed Project Report](Network_Reconnaissance_Report.pdf)
+- [Lab Setup Evidence](Evidence/01-Lab-Setup/)
+- [Nmap Scanning Evidence](Evidence/02-Nmap-Scans/)
+- [Wireshark Analysis Evidence](Evidence/03-Wireshark-Analysis/)
+- [Service Enumeration Evidence](Evidence/04-Service-Enumeration/)
+- [Security Findings](Evidence/05-Security-Findings/findings-summary.md)
+
+## Project Status
+
+Completed – December 2026.
